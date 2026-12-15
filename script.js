@@ -14,7 +14,7 @@ const tierDefinitions = {
 
 // 2026 已玩遊戲清單（同步渲染 index.html、game.html、tierlist.html）
 const playedGames = [
-{
+  {
     id: "re7",
     title: "Resident Evil 7",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900.jpg",
@@ -22,17 +22,9 @@ const playedGames = [
     verdict: "recommended", // recommended(綠) | mixed(灰) | avoid(紅)
     verdictLabel: "推薦",
     playtime: "8.9 小時",
-    priceValue: "可以等特價",
-    contentVolume: "一堆DLC",
-    pros: [
-      "RE系列多第三人稱，個人偏愛第一人稱的RE7",
-      "壓迫感超讚，某些場景畫面讓人印象深刻",
-      "難度適中，我這種憨憨也能玩完"
-    ],
-    cons: [
-      "一刷各種繞路迷路",
-      "選錯劇情結局會很幹",
-    ],
+    review: `可以等特價，DLC蠻多的。
+    RE系列大多是第三人稱，個人偏愛第一人稱遊戲，壓迫感超讚，某些場景畫面讓人印象深刻，玩到雞皮疙瘩，武器種類、小彩蛋、能找的東西很多，難度適中，我這種憨憨也能玩完。
+    缺點是一刷各種繞路迷路，選錯劇情結局會很幹。`,
     tags: ["#恐怖", "#劇情", "#單人"],
     steamUrl: "https://store.steampowered.com/app/418370/"
   },
@@ -43,11 +35,9 @@ const playedGames = [
     tier: "B",
     verdict: "mixed",
     verdictLabel: "普通",
-    playtime: "800 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    playtime: "今年800 小時",
+    review: `玩了2500小不想多說啥，謝謝DBD讓我變成主播，但依舊改不了他是憨遊的事實。
+    對新手來說很肝又有很多不公平處，10年了很多問題都還存在，優點是通行證免費續杯，造型便宜連動多，非對稱遊戲的龍頭。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/381210/"
   },
@@ -59,16 +49,10 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "21.8 小時",
-    priceValue: "適中",
-    contentVolume: "多但肝",
-    pros: ["和朋友多人玩挺有趣的",
-      "內容豐富，寬度和深度都不錯"
-    ],
-    cons: ["太肝，每月刷新",
-      "某些職業太坐牢",
-      "外掛小多亞服爆炸，有鎖ping不能去其他服避難",
-      "官方不太理玩家意見"
-    ],
+    review: `價格適中，內容多又肝。
+    和朋友多人玩挺有趣的，內容豐富，寬度和深度都不錯。
+    缺點是太肝且每月刷新、某些職業太坐牢、外掛小多亞服爆炸又有鎖 ping 不能去其他服避難，官方不太理玩家意見。
+    沒玩過太多戰爭FPS，不銳評太多。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/1867240/WARDOGS/"
   },
@@ -80,16 +64,11 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "21 小時",
-    priceValue: "小特價可買",
-    contentVolume: "多",
-    pros: ["定期大更新",
-      "內容豐富，很多彩蛋和細節",
-      "操作手感好"
-    ],
-    cons: ["小肝，但還能接受",
-      "在做的事大同小異",
-      "需要最高配置朋友"
-    ],
+    review: `內容算多，肝不肝都可以玩。
+    定期會有大更新，其中有很多彩蛋和細節，操作手感好。
+    整體在做的事大同小異，沒朋友一起玩會膩，想玩新東西需要一點時間刷。
+    
+    喜歡可愛的西部風格會愛這款`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3124540/Far_Far_West/"
   },
@@ -97,14 +76,11 @@ const playedGames = [
     id: "afterlight-the-apartment",
     title: "AFTERLIGHT: The Apartment",
     cover: "https://shared.steamstatic.com/store_item_assets/steam/apps/4986740/90e99dbd7dc7eef96dc1c99c13a88ec2f133a865/library_capsule_2x.jpg?t=1787583997",
-    tier: "",
+    tier: "C",
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "1.1 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: `有趣的小品恐遊，搞耍中帶點恐怖，恐怖中帶點搞耍，95塊不敢要求內容多，但不到2小就玩完了。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4986740/AFTERLIGHT_The_Apartment/"
   },
@@ -116,15 +92,8 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "9.2 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: ["剛玩很有趣很新鮮",
-      "內容多"
-    ],
-    cons: ["需要最高配置朋友",
-      "挫折感小重",
-      "越玩越無聊"
-    ],
+    review: `剛玩很有趣很新鮮，內容多。
+    需要最高配置朋友，挫折感小重，越玩越無聊一直爬一直摔。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2567870/Chained_Together/"
   },
@@ -136,13 +105,10 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "8.4 小時",
-    priceValue: "小特價可買",
-    contentVolume: "多且沒壓力",
-    pros: ["沒玩過音遊也能玩",
-      "治好我的電子陽痿",
-      "有趣的玩法好聽的音樂"
-    ],
-    cons: ["剛玩難度小高"],
+    review: `內容多且沒壓力。
+    沒玩過音遊(我)也能玩，治好我的電子陽痿。
+    有趣的玩法+好聽的音樂+讚讚的美術和故事。
+    剛玩難度小高但熟悉之後越玩越爽，成就感拉滿。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/774181/Rhythm_Doctor/"
   },
@@ -154,10 +120,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4286120/Photomaly/"
   },
@@ -169,10 +132,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "1 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2249160/September_7th/"
   },
@@ -184,10 +144,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2.6 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4705510/Happy_Wheels/"
   },
@@ -199,10 +156,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "11 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2016590/"
   },
@@ -214,10 +168,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "非常不推薦",
     playtime: "34.2 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3219630/Halloween_The_Game/"
   },
@@ -229,10 +180,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "14.3 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/224260/No_More_Room_in_Hell/"
   },
@@ -244,10 +192,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "2.9 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3114900/Dread_Flats/"
   },
@@ -259,10 +204,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "1.4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4018740/Hariti/"
   },
@@ -274,10 +216,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2.3 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4611990/%E6%97%A5%E6%9C%AC%E4%BA%8B%E6%95%85%E7%89%A9%E4%BB%B6%E7%9B%A3%E8%A6%96%E5%8D%94%E4%BC%9A3_Japan_Stigmatized_Property/"
   },
@@ -289,10 +228,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "16.6 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/251570/7_Days_to_Die/"
   },
@@ -304,10 +240,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "21.4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
   },
@@ -319,10 +252,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "3.4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/"
   },
@@ -334,10 +264,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2141730/"
   },
@@ -349,14 +276,8 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "16.4 小時",
-    priceValue: "可以等特價",
-    contentVolume: "主線約16–20小，劇情不錯",
-    pros: [
-      "劇情世界觀畫面頂級",
-    ],
-    cons: [
-      "操作性２代大於１代",
-    ],
+    review: `可以等特價，主線約 16–20 小時，劇情不錯。
+劇情、世界觀、畫面都是頂級，唯一小缺點是操作性２代大於１代。`,
     tags: ["#劇情", "#恐怖", "#單人"],
     steamUrl: "https://store.steampowered.com/app/1888930/"
   },
@@ -368,10 +289,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "24.9 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2531310/The_Last_of_Us_Part_II_Remastered/"
   },
@@ -383,10 +301,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "5.5 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3180070/No_Im_not_a_Human/"
   },
@@ -398,10 +313,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "6.1 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3762550/HELLMART/"
   },
@@ -413,10 +325,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "600 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/1808500/ARC_Raiders/"
   },
@@ -428,16 +337,8 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "16 小時",
-    priceValue: "等特價 150 元內可考慮",
-    contentVolume: "約 6–10 小時，偏短篇體驗",
-    pros: [
-      "像素畫風與配樂非常有特色",
-      "前期謎題設計有驚喜感"
-    ],
-    cons: [
-      "中段重複跑圖略顯枯燥",
-      "結局收尾太倉促，留下不少問號"
-    ],
+    review: `等特價 150 元內可考慮，約 6–10 小時偏短篇體驗。
+像素畫風與配樂非常有特色，前期謎題設計有驚喜感；但中段重複跑圖略顯枯燥，結局收尾太倉促，留下不少問號。`,
     tags: ["#像素", "#小品"],
     steamUrl: "https://store.steampowered.com/app/1799840/"
   },
@@ -449,10 +350,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "6.4 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#恐怖", "#生存", "#單人"],
     steamUrl: "https://store.steampowered.com/app/238320/Outlast/"
   },
@@ -464,10 +362,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "4.7 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#恐怖", "#合作", "#多人"],
     steamUrl: "https://store.steampowered.com/app/1304930/The_Outlast_Trials/"
   },
@@ -479,10 +374,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "1.5 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#恐怖", "#獨立遊戲", "#單人"],
     steamUrl: "https://store.steampowered.com/app/3751730/Loan_Shark/"
   },
@@ -494,13 +386,11 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "1.6 小時",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#恐怖", "#獨立遊戲", "#單人"],
     steamUrl: "https://store.steampowered.com/app/3288180/Tales_Beyond_The_Tomb_Pineville_Night_Stalker/"
-  },{
+  },
+  {
     id: "texas-chain-saw-massacre",
     title: "The Texas Chain Saw Massacre",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1433140/library_600x900.jpg",
@@ -508,10 +398,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#恐怖", "#生存", "#多人"],
     steamUrl: "https://store.steampowered.com/app/1433140/The_Texas_Chain_Saw_Massacre/"
   },
@@ -523,12 +410,9 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
-    steamUrl: "https://store.steampowered.com/app/5175310/" 
+    steamUrl: "https://store.steampowered.com/app/5175310/"
   },
   {
     id: "nuclear-survival",
@@ -538,10 +422,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2119830/"
   },
@@ -553,10 +434,7 @@ const playedGames = [
     verdict: "",
     verdictLabel: "",
     playtime: "",
-    priceValue: "",
-    contentVolume: "",
-    pros: [],
-    cons: [],
+    review: ``,
     tags: ["#劇情", "#獨立遊戲", "#單人"],
     steamUrl: "https://store.steampowered.com/app/4150720/PUKEY_GODDESS_SHOT_TRICK/"
   }
@@ -775,7 +653,7 @@ function initIndexPage() {
 }
 
 /* =========================================================
-   5. 遊戲細項頁渲染 (game.html)
+5. 遊戲細項頁渲染 (game.html)
 ========================================================= */
 function initGamePage() {
   const listEl = document.getElementById("game-review-list");
@@ -805,6 +683,12 @@ function initGamePage() {
     listEl.innerHTML = list
       .map((game) => {
         const verdictClass = `verdict-${escapeHtml(game.verdict)}`;
+        const playtimeText = game.playtime ? escapeHtml(game.playtime) : "尚未記錄";
+        const reviewText =
+          game.review && game.review.trim() !== ""
+            ? escapeHtml(game.review.trim())
+            : "尚未撰寫評論。";
+
         return `
         <article class="game-card" id="${escapeHtml(game.id)}">
           <header class="game-card-header ${verdictClass}">
@@ -821,33 +705,15 @@ function initGamePage() {
               </a>
             </div>
             <div class="game-card-details">
-              <div class="meta-grid">
+              <div class="meta-single">
                 <div class="meta-box">
                   <span class="meta-label">遊玩時數</span>
-                  <span class="meta-value">${escapeHtml(game.playtime)}</span>
-                </div>
-                <div class="meta-box">
-                  <span class="meta-label">價格 CP 值</span>
-                  <span class="meta-value">${escapeHtml(game.priceValue)}</span>
-                </div>
-                <div class="meta-box">
-                  <span class="meta-label">內容份量</span>
-                  <span class="meta-value">${escapeHtml(game.contentVolume)}</span>
+                  <span class="meta-value">${playtimeText}</span>
                 </div>
               </div>
-              <div class="pros-cons-grid">
-                <div class="review-box box-pros">
-                  <h3>＋ 優點</h3>
-                  <ul>
-                    ${(game.pros || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-                  </ul>
-                </div>
-                <div class="review-box box-cons">
-                  <h3>－ 缺點</h3>
-                  <ul>
-                    ${(game.cons || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-                  </ul>
-                </div>
+              <div class="review-box box-comment">
+                <h3>✎ 遊玩評論</h3>
+                <p class="review-text">${reviewText}</p>
               </div>
               <div class="card-tags-row">
                 ${(game.tags || []).map((t) => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("")}
@@ -888,7 +754,6 @@ function initGamePage() {
   setTimeout(highlightTargetFromHash, 80);
   window.addEventListener("hashchange", highlightTargetFromHash);
 }
-
 /* =========================================================
    6. 遊戲排行頁渲染 (tierlist.html)
 ========================================================= */
