@@ -66,7 +66,7 @@ const playedGames = [
     ],
     cons: ["太肝，每月刷新",
       "某些職業太坐牢",
-      "外掛小多，亞服毀滅，有鎖ping不能去其他服避難",
+      "外掛小多亞服爆炸，有鎖ping不能去其他服避難",
       "官方不太理玩家意見"
     ],
     tags: [],
@@ -544,6 +544,21 @@ const playedGames = [
     cons: [],
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2119830/"
+  },
+  {
+    id: "pukey-goddess-shot-trick",
+    title: "PUKEY GODDESS SHOT TRICK",
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/2115f81764d926edd8bf36ad837495c2adce1f10/library_capsule.jpg",
+    tier: "",
+    verdict: "",
+    verdictLabel: "",
+    playtime: "",
+    priceValue: "",
+    contentVolume: "",
+    pros: [],
+    cons: [],
+    tags: ["#劇情", "#獨立遊戲", "#單人"],
+    steamUrl: "https://store.steampowered.com/app/4150720/PUKEY_GODDESS_SHOT_TRICK/"
   }
 ];
 
@@ -597,6 +612,14 @@ const futureGames = [
     statusTag: "#補坑",
     styleTags: ["#合作", "#解謎", "#多人"],
     steamUrl: "https://store.steampowered.com/app/1478500/Big_Walk/"
+  },
+  {
+    id: "deltarune",
+    title: "DELTARUNE",
+    cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/library_600x900.jpg",
+    statusTag: "#補坑", // 可依實際狀況改為 #尚未發售 | #demo | #觀眾送了必玩
+    styleTags: ["#像素", "#RPG", "#單人"],
+    steamUrl: "https://store.steampowered.com/app/1671210/DELTARUNE/"
   }
 ];
 
