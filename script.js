@@ -5,8 +5,8 @@
 // S-F 六階說明定義（tierlist.html 懸停／手機點擊顯示）
 const tierDefinitions = {
   S: "完全戳中我",
-  A: "整體好玩，值得入手。",
-  B: "還不錯等特價或對電波再買。",
+  A: "值得入手",
+  B: "還不錯，好玩",
   C: "中規中矩可圈可點",
   D: "小浪費錢，偏憨",
   F: "純純電子垃圾快逃"
@@ -35,7 +35,7 @@ const playedGames = [
     tier: "B",
     verdict: "mixed",
     verdictLabel: "普通",
-    playtime: "今年800 小時",
+    playtime: "今年500小時",
     review: `玩了2500小不想多說啥，謝謝DBD讓我變成主播，但依舊改不了他是憨遊的事實。
     對新手來說很肝又有很多不公平處，10年了很多問題都還存在，優點是通行證免費續杯，造型便宜連動多，非對稱遊戲的龍頭。`,
     tags: [],
@@ -106,7 +106,7 @@ const playedGames = [
     verdictLabel: "推薦",
     playtime: "8.4 小時",
     review: `內容多且沒壓力。
-    沒玩過音遊(我)也能玩，治好我的電子陽痿。
+    沒玩過音遊(我)也能玩，不需要傳統音遊需要的手速，治好我的電子陽痿。
     有趣的玩法+好聽的音樂+讚讚的美術和故事。
     剛玩難度小高但熟悉之後越玩越爽，成就感拉滿。`,
     tags: [],
@@ -116,11 +116,13 @@ const playedGames = [
     id: "photomaly",
     title: "Photomaly",
     cover: "https://cdn2.steamgriddb.com/thumb/3c41bdbaa12276323f718833600e88af.jpg",
-    tier: "",
+    tier: "C",
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2 小時",
-    review: ``,
+    review: `今年覺得最不錯的小品恐怖遊戲之一。
+    雙結局+存檔點+豐富的事件，玩起來各方面都有達到我對小品恐怖遊戲的要求。
+    故事也還算有意思，至少可以支撐我玩完兩小時，開台也挺有效果。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4286120/Photomaly/"
   },
