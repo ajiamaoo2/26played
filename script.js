@@ -24,7 +24,8 @@ const playedGames = [
     playtime: "8.9 小時",
     review: `可以等特價，DLC蠻多的。
     RE系列大多是第三人稱，個人偏愛第一人稱遊戲，壓迫感超讚，某些場景畫面讓人印象深刻，玩到雞皮疙瘩，武器種類、小彩蛋、能找的東西很多，難度適中，我這種憨憨也能玩完。
-    缺點是一刷各種繞路迷路，選錯劇情結局會很幹。`,
+    缺點是一刷各種繞路迷路，選錯劇情結局會很幹。
+    JZ親友庫提供`,
     tags: ["#恐怖", "#劇情", "#單人"],
     steamUrl: "https://store.steampowered.com/app/418370/"
   },
@@ -67,8 +68,7 @@ const playedGames = [
     review: `內容算多，肝不肝都可以玩。
     定期會有大更新，其中有很多彩蛋和細節，操作手感好。
     整體在做的事大同小異，沒朋友一起玩會膩，想玩新東西需要一點時間刷。
-    
-    喜歡可愛的西部風格會愛這款`,
+    喜歡可愛的西部風格會愛這款。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3124540/Far_Far_West/"
   },
@@ -108,7 +108,8 @@ const playedGames = [
     review: `內容多且沒壓力。
     沒玩過音遊(我)也能玩，不需要傳統音遊需要的手速，治好我的電子陽痿。
     有趣的玩法+好聽的音樂+讚讚的美術和故事。
-    剛玩難度小高但熟悉之後越玩越爽，成就感拉滿。`,
+    剛玩難度小高但熟悉之後越玩越爽，成就感拉滿。
+    延延贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/774181/Rhythm_Doctor/"
   },
@@ -120,7 +121,7 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2 小時",
-    review: `今年覺得最不錯的小品恐怖遊戲之一。
+    review: `今年覺得不錯的小品恐怖遊戲之一。
     雙結局+存檔點+豐富的事件，玩起來各方面都有達到我對小品恐怖遊戲的要求。
     故事也還算有意思，至少可以支撐我玩完兩小時，開台也挺有效果。`,
     tags: [],
@@ -130,11 +131,13 @@ const playedGames = [
     id: "september-7th",
     title: "September 7th",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249160/library_600x900.jpg",
-    tier: "",
+    tier: "C",
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "1 小時",
-    review: ``,
+    review: `很普通的小品恐怖遊戲。
+    各種廉價嚇跳，雖然我有被嚇到。
+    引導有點差，超過一次卡關，劇情普普，這價格不要求啥。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2249160/September_7th/"
   },
@@ -142,11 +145,12 @@ const playedGames = [
     id: "happy-wheels",
     title: "Happy Wheels",
     cover: "https://cdn2.steamgriddb.com/thumb/a9bd9c0b408807b73409246cd272a4d2.jpg",
-    tier: "",
+    tier: "B",
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2.6 小時",
-    review: ``,
+    review: `童年不多說，回味還是很好玩，從網頁版變成steam版優化好很多。
+    卡菈贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4705510/Happy_Wheels/"
   },
@@ -158,7 +162,8 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "11 小時",
-    review: ``,
+    review: `原本就有玩過但沒買完整版，這遊戲的風格我還是很愛的，獨特的戰鬥方式讓它玩起來的手感和其他遊戲差很多。
+    缺點就是經驗差距還是蠻大的，沒人帶PVP幾乎不太可能打贏老玩家，聽說老闆在搞事，`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2016590/"
   },
@@ -170,7 +175,7 @@ const playedGames = [
     verdict: "avoid",
     verdictLabel: "非常不推薦",
     playtime: "34.2 小時",
-    review: ``,
+    review: `電子垃圾`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3219630/Halloween_The_Game/"
   },
