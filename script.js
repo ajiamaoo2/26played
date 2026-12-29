@@ -158,12 +158,13 @@ const playedGames = [
     id: "dark-and-darker",
     title: "Dark and Darker",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016590/library_600x900.jpg",
-    tier: "",
+    tier: "C",
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "11 小時",
     review: `原本就有玩過但沒買完整版，這遊戲的風格我還是很愛的，獨特的戰鬥方式讓它玩起來的手感和其他遊戲差很多。
-    缺點就是經驗差距還是蠻大的，沒人帶PVP幾乎不太可能打贏老玩家，聽說老闆在搞事，`,
+    缺點就是經驗差距還是蠻大的，沒人帶PVP幾乎不太可能打贏老玩家，聽說老闆在搞事，搞到幾乎沒人願意玩了。
+    季災贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/2016590/"
   },
@@ -171,11 +172,12 @@ const playedGames = [
     id: "halloween-the-game",
     title: "Halloween: The Game",
     cover: "https://cdn2.steamgriddb.com/thumb/95213e36b79f4b3ac1bdb90434fdb600.jpg",
-    tier: "",
+    tier: "F",
     verdict: "avoid",
     verdictLabel: "非常不推薦",
     playtime: "34.2 小時",
-    review: `電子垃圾`,
+    review: `電子垃圾，過氣的比誰都快，白痴公司拿到IP就瞎搞，更新比我用腳做都差，剛上線３萬人現在剩不到３００
+    。`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3219630/Halloween_The_Game/"
   },
@@ -183,23 +185,30 @@ const playedGames = [
     id: "nmrih2",
     title: "No More Room in Hell II",
     cover: "https://cdn2.steamgriddb.com/thumb/92b9fe5c8ce2331f5e5a0ffd7f747b69.jpg",
-    tier: "",
+    tier: "B",
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "14.3 小時",
-    review: ``,
+    review: `硬核殭屍PVE撤離遊戲，剛玩的時候還是挺上頭的，有和朋友一起玩的話更好玩。
+    遊戲內容量與價格不符，太容易膩了，每場就是作業性的搜物資武器、解任務、殺殭屍、撤離。
+    膩的很快，特價到２字頭可以買，原價不值得。`,
     tags: [],
-    steamUrl: "https://store.steampowered.com/app/224260/No_More_Room_in_Hell/"
+    steamUrl: "https://store.steampowered.com/app/292000/No_More_Room_in_Hell_2/"
   },
   {
     id: "dread-flats",
     title: "凶寓 (Dread Flats)",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3114900/library_600x900.jpg",
-    tier: "",
+    tier: "D",
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "2.9 小時",
-    review: ``,
+    review: `雖然這價格不該要求啥，但當初看到評論區各種好評我是真的對它抱有一絲期待。
+    這價格給的內容量來說很多、還有免費DLC，但品質真的不太行，比一般小品恐怖遊戲糟。
+    怪物建模各種炸，追逐戰也是一坨，制式化的流程毫無新意，無聊到讓人玩下去都很困難。
+    我理解這種價位的恐怖遊戲需要一些流程拖時間，也沒辦法做得很細緻但真的太無聊了，相比之下其他小品做得更好。
+    steam留言中式恐怖遊戲教科書的人這輩子有了。
+    JZ贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/3114900/Dread_Flats/"
   },
@@ -207,11 +216,14 @@ const playedGames = [
     id: "hariti",
     title: "鬼子母 (Hariti)",
     cover: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018740/33039aac8f79847143cf85fda094e7263f066de3/header.jpg?t=1786496319",
-    tier: "",
+    tier: "C",
     verdict: "avoid",
     verdictLabel: "不推薦",
     playtime: "1.4 小時",
-    review: ``,
+    review: `跟凶寓同個製作團隊，因為比上一代好所以評價好一點但依舊不推薦。
+    這代問題大概就是劇情太屎，結局毫無邏輯，我是個不怎麼看劇情的人，劇情通常來說只是加分項，但憨到一定程度多少還是會影響體驗。
+    跟上代比，這代的份圍和追逐戰好一點。
+    JZ贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4018740/Hariti/"
   },
@@ -219,11 +231,13 @@ const playedGames = [
     id: "jsp3",
     title: "日本事故物件監視協会3 (JSP3)",
     cover: "https://cdn2.steamgriddb.com/thumb/745092f31b956f475986b0cfc903ad80.jpg",
-    tier: "",
+    tier: "B",
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "2.3 小時",
-    review: ``,
+    review: `這遊戲能出到３帶不是沒理由的，整體完下來還是挺有趣的，甚至準備推出４代。
+    剛玩不熟悉會稍微難一點，之後就駕輕就熟，恐怖版的找不同，開台還是挺有意思的，互動感不錯。
+    兔頭贊助`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/4611990/%E6%97%A5%E6%9C%AC%E4%BA%8B%E6%95%85%E7%89%A9%E4%BB%B6%E7%9B%A3%E8%A6%96%E5%8D%94%E4%BC%9A3_Japan_Stigmatized_Property/"
   },
@@ -235,7 +249,7 @@ const playedGames = [
     verdict: "mixed",
     verdictLabel: "普通",
     playtime: "16.6 小時",
-    review: ``,
+    review: `節奏很慢的殭屍工藝生存，`,
     tags: [],
     steamUrl: "https://store.steampowered.com/app/251570/7_Days_to_Die/"
   },
@@ -344,8 +358,8 @@ const playedGames = [
     verdict: "recommended",
     verdictLabel: "推薦",
     playtime: "16 小時",
-    review: `等特價 150 元內可考慮，約 6–10 小時偏短篇體驗。
-像素畫風與配樂非常有特色，前期謎題設計有驚喜感；但中段重複跑圖略顯枯燥，結局收尾太倉促，留下不少問號。`,
+    review: `今年玩過最好玩的遊戲之一，超爽超好玩。
+    喜歡探索`,
     tags: ["#像素", "#小品"],
     steamUrl: "https://store.steampowered.com/app/1799840/"
   },
